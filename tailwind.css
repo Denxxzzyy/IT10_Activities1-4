@@ -1,0 +1,169 @@
+/*! tailwindcss v4.3.5 | MIT License | https://tailwindcss.com */
+@layer properties;
+:root, :host {
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', Arial,
+    sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New',
+    monospace;
+  --color-red-600: oklch(57.7% 0.245 27.325);
+  --color-yellow-600: oklch(68.1% 0.162 75.834);
+  --color-blue-200: oklch(88.2% 0.059 254.128);
+  --color-blue-400: oklch(70.7% 0.165 254.624);
+  --color-blue-500: oklch(62.3% 0.214 259.815);
+  --color-blue-600: oklch(54.6% 0.245 262.881);
+  --color-blue-800: oklch(42.4% 0.199 265.638);
+  --spacing: 0.25rem;
+  --text-2xl: 1.5rem;
+  --text-2xl--line-height: calc(2 / 1.5);
+  --text-3xl: 1.875rem;
+  --text-3xl--line-height: calc(2.25 / 1.875);
+  --font-weight-bold: 700;
+}
+.container {
+  width: 100%;
+  @media (width >= 40rem) {
+    max-width: 40rem;
+  }
+  @media (width >= 48rem) {
+    max-width: 48rem;
+  }
+  @media (width >= 64rem) {
+    max-width: 64rem;
+  }
+  @media (width >= 80rem) {
+    max-width: 80rem;
+  }
+  @media (width >= 96rem) {
+    max-width: 96rem;
+  }
+}
+.flex {
+  display: flex;
+}
+.h-5 {
+  height: calc(var(--spacing) * 5);
+}
+.h-30 {
+  height: calc(var(--spacing) * 30);
+}
+.h-40 {
+  height: calc(var(--spacing) * 40);
+}
+.h-50 {
+  height: calc(var(--spacing) * 50);
+}
+.h-100 {
+  height: calc(var(--spacing) * 100);
+}
+.h-1000 {
+  height: calc(var(--spacing) * 1000);
+}
+.w-5 {
+  width: calc(var(--spacing) * 5);
+}
+.w-50 {
+  width: calc(var(--spacing) * 50);
+}
+.w-500 {
+  width: calc(var(--spacing) * 500);
+}
+.max-w-50 {
+  max-width: calc(var(--spacing) * 50);
+}
+.max-w-500 {
+  max-width: calc(var(--spacing) * 500);
+}
+.max-w-\[200px\] {
+  max-width: 200px;
+}
+.flex-col {
+  flex-direction: column;
+}
+.flex-row {
+  flex-direction: row;
+}
+.items-center {
+  align-items: center;
+}
+.justify-between {
+  justify-content: space-between;
+}
+.border-r {
+  border-right-style: var(--tw-border-style);
+  border-right-width: 1px;
+}
+.border-r-\[10px\] {
+  border-right-style: var(--tw-border-style);
+  border-right-width: 10px;
+}
+.border-r-\[10pxs\] {
+  border-right-color: 10pxs;
+}
+.border-r-\[10pxsz\] {
+  border-right-color: 10pxsz;
+}
+.bg-blue-200 {
+  background-color: var(--color-blue-200);
+}
+.bg-blue-400 {
+  background-color: var(--color-blue-400);
+}
+.bg-blue-500 {
+  background-color: var(--color-blue-500);
+}
+.bg-blue-600 {
+  background-color: var(--color-blue-600);
+}
+.bg-blue-800 {
+  background-color: var(--color-blue-800);
+}
+.font-\[\'Courier_New\'\,Courier\,monospace\] {
+  font-family: 'Courier New',Courier,monospace;
+}
+.text-2xl {
+  font-size: var(--text-2xl);
+  line-height: var(--tw-leading, var(--text-2xl--line-height));
+}
+.text-3xl {
+  font-size: var(--text-3xl);
+  line-height: var(--tw-leading, var(--text-3xl--line-height));
+}
+.text-\[15px\] {
+  font-size: 15px;
+}
+.text-\[17px\] {
+  font-size: 17px;
+}
+.text-\[20px\] {
+  font-size: 20px;
+}
+.text-\[25px\] {
+  font-size: 25px;
+}
+.font-bold {
+  --tw-font-weight: var(--font-weight-bold);
+  font-weight: var(--font-weight-bold);
+}
+.text-red-600 {
+  color: var(--color-red-600);
+}
+.text-yellow-600 {
+  color: var(--color-yellow-600);
+}
+@property --tw-border-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+@property --tw-font-weight {
+  syntax: "*";
+  inherits: false;
+}
+@layer properties {
+  @supports ((-webkit-hyphens: none) and (not (margin-trim: block))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
+    *, ::before, ::after, ::backdrop {
+      --tw-border-style: solid;
+      --tw-font-weight: initial;
+    }
+  }
+}

@@ -1,0 +1,106 @@
+body {
+  color: rgb(35, 65, 45);
+  font-family: 'Courier New', Courier, monospace;
+  background-color: rgb(232, 245, 235);
+}
+
+.container {
+  margin:auto;
+  margin: 50px 20% 0% 20%;
+  border: 2px solid rgb(74, 160, 95);
+  padding: 20px 60px 40px 60px;
+  border-radius: 20px;
+  background-color: white;
+}
+
+h1 {
+  text-align: center;
+  color: rgb(35, 120, 60);
+}
+
+.bio {
+  text-align:justify;
+}
+
+.bio-text {
+  text-align: center;
+  color: rgb(48, 140, 72);
+}
+
+.hobbies {
+  margin: 40px 0px 0px 0px;
+  color: rgb(48, 140, 72);
+}
+
+li {
+  margin: 8px 0px 8px 0px;
+}
+
+.btn-container {
+  display:flex;
+  flex-direction: row;
+  justify-content:center;
+  gap: 9px;
+}
+
+.btn-FB{
+  padding: 10px 25px 10px 25px;
+  border-radius: 10px;
+  border: 1px solid white;
+  color: white;
+  font-weight: bold;
+  background-color: rgb(22, 146, 248);
+  cursor: pointer;
+}
+.btn-FB:hover{
+  padding: 10px 25px 10px 25px;
+  border-radius: 10px;
+  border: 1px solid white;
+  color: white;
+  font-weight: bold;
+  background-color: rgb(68, 164, 242);
+  cursor: pointer;
+}
+
+.btn-IG {
+  padding: 10px 25px 10px 25px;
+  border-radius: 10px;
+  border: 1px solid white;
+  color: white;
+  font-weight: bold;
+  background-color: rgb(249, 65, 105);
+  cursor: pointer;
+}
+
+.btn-IG:hover {
+  padding: 10px 25px 10px 25px;
+  border-radius: 10px;
+  border: 1px solid white;
+  color: white;
+  font-weight: bold;
+  background-color: rgb(247, 93, 126);
+  cursor: pointer;
+}
+
+.btn-container {
+  text-align: center;
+}
+
+.btn-TIKTOK {
+  padding: 10px 40px 10px 40px;
+  border-radius: 10px;
+  border: 1px solid white;
+  color: white;
+  font-weight: bold;
+  background-color: rgb(5, 0, 1);
+  cursor: pointer;
+}
+
+.btn-TIKTOK:hover {
+  padding: 10px 40px 10px 40px;
+  border-radius: 10px;
+  border: 1px solid white;
+  font-weight: bold;
+  background-color: rgb(63, 62, 62);
+  cursor: pointer;
+}            

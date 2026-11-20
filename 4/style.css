@@ -1,0 +1,170 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: rgb(35, 65, 45);
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: rgb(232, 245, 235);
+}
+
+main {
+  width: 90%;
+  max-width: 600px;
+  margin: auto;
+  padding: 50px 0px;
+}
+
+.form-card {
+  overflow: hidden;
+  border: 2px solid rgb(74, 160, 95);
+  border-radius: 16px;
+  background-color: white;
+  box-shadow: 0px 12px 30px rgba(35, 100, 55, 0.12);
+}
+
+.form-header {
+  padding: 30px 38px;
+  border-bottom: 1px solid rgb(194, 225, 201);
+  background-color: rgb(242, 250, 244);
+}
+
+.activity-label {
+  margin: 0px 0px 12px 0px;
+  color: rgb(48, 140, 72);
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0px 0px 9px 0px;
+  color: rgb(35, 120, 60);
+  font-size: 32px;
+}
+
+.header-description {
+  margin: 0;
+  color: rgb(83, 110, 91);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+form {
+  padding: 32px 38px 36px 38px;
+}
+
+.required-note {
+  margin: 0px 0px 24px 0px;
+  color: rgb(91, 115, 98);
+  font-size: 13px;
+}
+
+.required-note span,
+label span {
+  color: rgb(35, 140, 65);
+}
+
+.form-group {
+  margin-bottom: 22px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  color: rgb(35, 75, 48);
+  font-size: 14px;
+  font-weight: bold;
+}
+
+label small {
+  color: rgb(103, 125, 110);
+  font-size: 12px;
+  font-weight: normal;
+}
+
+input,
+select,
+textarea {
+  display: block;
+  width: 100%;
+  padding: 12px 13px;
+  border: 1px solid rgb(171, 204, 178);
+  border-radius: 8px;
+  color: rgb(35, 65, 45);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  background-color: white;
+}
+
+textarea {
+  min-height: 110px;
+  resize: vertical;
+  line-height: 1.5;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: rgb(145, 160, 150);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: rgb(48, 140, 72);
+  outline: 3px solid rgba(74, 160, 95, 0.18);
+}
+
+.input-hint {
+  margin: 7px 0px 0px 0px;
+  color: rgb(103, 125, 110);
+  font-size: 12px;
+}
+
+button {
+  width: 100%;
+  padding: 13px 20px;
+  border: 0;
+  border-radius: 8px;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  background-color: rgb(48, 140, 72);
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: rgb(35, 120, 60);
+}
+
+button:focus {
+  outline: 3px solid rgba(74, 160, 95, 0.25);
+  outline-offset: 3px;
+}
+
+.form-note {
+  margin: 16px 0px 0px 0px;
+  color: rgb(103, 125, 110);
+  font-size: 12px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  main {
+    padding: 25px 0px;
+  }
+
+  .form-header,
+  form {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  h1 {
+    font-size: 27px;
+  }
+}

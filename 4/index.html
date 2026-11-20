@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Activity 4 - Student Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main>
+    <section class="form-card" aria-labelledby="form-title">
+      <header class="form-header">
+        <p class="activity-label">Activity 04 / School Club</p>
+        <h1 id="form-title">Student Registration</h1>
+        <p class="header-description">
+          Meet new people, learn something new, and become part of the club.
+        </p>
+      </header>
+
+      <form action="index.html" method="get">
+        <p class="required-note">Fields marked <span>*</span> are required.</p>
+
+        <div class="form-group">
+          <label for="student-name">Full name <span>*</span></label>
+          <input id="student-name" type="text" name="student-name" autocomplete="name" required
+            placeholder="e.g. Denriel Arthur D. Fernandez">
+        </div>
+
+        <div class="form-group">
+          <label for="student-email">Email address <span>*</span></label>
+          <input id="student-email" type="email" name="student-email" autocomplete="email" required
+            placeholder="e.g. denriel@example.com">
+        </div>
+
+        <div class="form-group">
+          <label for="student-course">Course <span>*</span></label>
+          <select id="student-course" name="student-course" required>
+            <option value="" disabled selected>Select your course</option>
+            <option value="bsit">BS Information Technology</option>
+            <option value="bscs">BS Computer Science</option>
+            <option value="bsis">BS Information Systems</option>
+            <option value="bsba">BS Business Administration</option>
+            <option value="bsed">Bachelor of Secondary Education</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="join-reason">
+            Why would you like to join?
+            <small>(optional)</small>
+          </label>
+          <textarea id="join-reason" name="join-reason" rows="4" aria-describedby="reason-hint"
+            placeholder="Tell us about your interests and what you hope to learn."></textarea>
+          <p id="reason-hint" class="input-hint">A sentence or two is enough.</p>
+        </div>
+
+        <button type="submit">Submit Registration</button>
+
+        <p class="form-note">
+          Practice form only. Submitting reloads this page.<br>
+          No account is created and no registration is saved.
+        </p>
+      </form>
+    </section>
+  </main>
+</body>
+
+</html>
