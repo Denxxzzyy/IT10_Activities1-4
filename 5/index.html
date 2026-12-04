@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Activity 5 - Campus Club</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="logo" href="#about">Campus<span>Connect</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#activities">Activities</a>
+      <a href="#join">Join</a>
+      <a class="join-link" href="#join">Join Us</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="about">
+      <p class="eyebrow">Find your people. Try something new.</p>
+      <h1>Make campus<br><span>more yours.</span></h1>
+      <p class="hero-copy">Campus Connect brings students together through creative projects, friendly competition, and community events.</p>
+      <a class="primary-link" href="#join">Join the club</a>
+    </section>
+
+    <section class="activities" id="activities">
+      <div class="section-heading">
+        <p class="eyebrow">There’s a place for you here</p>
+        <h2>Find your next favorite</h2>
+      </div>
+      <div class="activity-list">
+        <article class="activity-card">
+          <div class="activity-icon" aria-hidden="true">✦</div>
+          <h3>Creative Studio</h3>
+          <p>Share ideas, learn new skills, and work on fun design and content projects with other students.</p>
+        </article>
+        <article class="activity-card">
+          <div class="activity-icon" aria-hidden="true">◎</div>
+          <h3>Game Nights</h3>
+          <p>Bring a friend or meet someone new over casual games, team challenges, and friendly tournaments.</p>
+        </article>
+        <article class="activity-card">
+          <div class="activity-icon" aria-hidden="true">♡</div>
+          <h3>Campus Care</h3>
+          <p>Take part in small community projects that make our campus more welcoming and connected.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="join-section" id="join">
+      <div class="join-copy">
+        <p class="eyebrow">Your next chapter starts here</p>
+        <h2>Come be part of it.</h2>
+        <p>Leave your details and take the first step. We’d love to have you with us.</p>
+      </div>
+      <form action="index.html" method="get">
+        <div class="form-group">
+          <label for="student-name">Your name <span>*</span></label>
+          <input id="student-name" name="student-name" type="text" autocomplete="name" placeholder="Enter your name" required>
+        </div>
+        <div class="form-group">
+          <label for="student-email">Email address <span>*</span></label>
+          <input id="student-email" name="student-email" type="email" autocomplete="email" placeholder="you@example.com" required>
+        </div>
+        <button type="submit">Join Us</button>
+        <p class="form-note">Practice form only. Submitting reloads this page; no information is saved.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo" href="#about">Campus<span>Connect</span></a>
+    <p>Made for students, built around community.</p>
+  </footer>
+</body>
+
+</html>
